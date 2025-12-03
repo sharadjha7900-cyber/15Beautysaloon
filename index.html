@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beauty Salon</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            background: #fff7f9;
+        }
+
+        header {
+            background: #ffb6c1;
+            padding: 20px;
+            text-align: center;
+            color: white;
+            font-size: 28px;
+            font-weight: bold;
+        }
+
+        nav {
+            background: #ffe4ec;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            text-decoration: none;
+            margin: 0 20px;
+            font-size: 18px;
+            color: #b2004c;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #ff2d75;
+        }
+
+        .section {
+            padding: 40px;
+            text-align: center;
+        }
+
+        .services {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 0 10px #ffdde7;
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .gallery img {
+            width: 100%;
+            border-radius: 12px;
+            box-shadow: 0 0 10px #ffc1d6;
+        }
+
+        form {
+            background: white;
+            padding: 30px;
+            width: 90%;
+            max-width: 500px;
+            margin: auto;
+            border-radius: 12px;
+            box-shadow: 0 0 10px #ffc1d6;
+        }
+
+        form input, form select, form textarea {
+            width: 95%;
+            padding: 10px;
+            margin: 10px 0;
+            border-radius: 8px;
+            border: 1px solid #ffb6c1;
+        }
+
+        button {
+            background: #ff6699;
+            border: none;
+            padding: 12px 30px;
+            color: white;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 18px;
+        }
+
+        button:hover {
+            background: #ff3366;
+        }
+
+        footer {
+            background: #ffb6c1;
+            padding: 15px;
+            text-align: center;
+            margin-top: 40px;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+
+<header>🌸 Glamour Beauty Salon</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#services">Services</a>
+    <a href="#booking">Booking</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<!-- HOME -->
+<section id="home" class="section">
+    <h1>Welcome to Glamour Beauty Salon</h1>
+    <p>Your beauty, our responsibility. Experience luxury, relaxation, and care.</p>
+    <img src="https://via.placeholder.com/800x350/ffdae5/000000?text=Beauty+Salon+Banner" 
+         style="width:80%;border-radius:15px;">
+</section>
+
+<!-- SERVICES -->
+<section id="services" class="section">
+    <h2>Our Services</h2>
+
+    <div class="services">
+        <div class="card">
+            <h3>💇 Hair Styling</h3>
+            <p>Trendy cuts, smoothening, keratin, & more.</p>
+        </div>
+
+        <div class="card">
+            <h3>💅 Manicure & Pedicure</h3>
+            <p>Pamper your hands & feet with premium care.</p>
+        </div>
+
+        <div class="card">
+            <h3>💆 Spa & Massage</h3>
+            <p>Relaxing full-body and head massages.</p>
+        </div>
+
+        <div class="card">
+            <h3>👩‍🦰 Makeup</h3>
+            <p>Bridal, party, and professional makeup services.</p>
+        </div>
+    </div>
+</section>
+
+<!-- BOOKING -->
+<section id="booking" class="section">
+    <h2>Book an Appointment</h2>
+
+    <form>
+        <input type="text" placeholder="Full Name" required>
+        <input type="text" placeholder="Phone Number" required>
+        <select required>
+            <option>Choose Service</option>
+            <option>Hair Styling</option>
+            <option>Makeup</option>
+            <option>Spa</option>
+            <option>Pedicure / Manicure</option>
+        </select>
+        <input type="date" required>
+        <textarea placeholder="Additional Notes"></textarea>
+
+        <button>Book Now</button>
+    </form>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery" class="section">
+    <h2>Before & After Gallery</h2>
+
+    <div class="gallery">
+        <img src="https://via.placeholder.com/350x350/ffcddf/000000?text=Before+1">
+        <img src="https://via.placeholder.com/350x350/ff8fb3/000000?text=After+1">
+        <img src="https://via.placeholder.com/350x350/ffcddf/000000?text=Before+2">
+        <img src="https://via.placeholder.com/350x350/ff8fb3/000000?text=After+2">
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section">
+    <h2>Contact Us</h2>
+    <p>📍 Address: MG Road, Near City Mall</p>
+    <p>📞 Phone: +91 98765 43210</p>
+    <p>📧 Email: glamour@salon.com</p>
+</section>
+
+=
+</body>
+</html>
